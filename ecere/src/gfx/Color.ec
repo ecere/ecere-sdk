@@ -584,7 +584,7 @@ public enum DefinedColor : Color
    purple              = Color { 128,   0, 128 },
    darkMagenta         = Color { 139,   0, 139 },
    magenta             = Color { 255,   0, 255 },
-   fuschia             = Color { 255,   0, 255 },
+   fuchsia             = Color { 255,   0, 255 },
    orchid              = Color { 218, 112, 214 },
    mediumVioletRed     = Color { 199,  21, 133 },
    deepPink            = Color { 255,  20, 147 },
