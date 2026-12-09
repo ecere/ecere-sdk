@@ -2321,7 +2321,7 @@ class CodeEditor : Window
             lineNumber = lineNumber < editBox.numLines ? lineNumber : editBox.numLines - 1;
             len = strlen(editBox.line.text);
             editBox.GoToLineNum(lineNumber);
-            editBox.GoToPosition(editBox.line, lineNumber, charPos <= len ? charPos - 1 : (len ? len - 1 : 0));
+            editBox.GoToPosition(editBox.line, lineNumber, charPos <= len ? charPos : len);
             editBox.scroll = scroll;
             updatingCode = false;
             loadingFile = false;

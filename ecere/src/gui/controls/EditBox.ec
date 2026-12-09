@@ -5083,7 +5083,7 @@ public:
       {
          Deselect();
          DelCh(this.lines.first, 0, 0, this.lines.last, this.lineCount-1, ((EditLine)(this.lines.last)).count, true);
-         SetViewToCursor(true);
+         GoToHome(true);
          UpdateDirty();
          Modified();
       }
